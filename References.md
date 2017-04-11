@@ -7,3 +7,4 @@
 ## Interesting readings and exercises not directly related to the project
 
 * ICFP Programming Contest - http://boundvariable.org
+* PiFox - https://github.com/ICTeam28/PiFox
